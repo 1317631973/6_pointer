@@ -1,0 +1,3 @@
+D:/study/6_pointer/6-4malloc/cmake-build-debug/CMakeFiles/6_4malloc.dir
+D:/study/6_pointer/6-4malloc/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/study/6_pointer/6-4malloc/cmake-build-debug/CMakeFiles/rebuild_cache.dir
